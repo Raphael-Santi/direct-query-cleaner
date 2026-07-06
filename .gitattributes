@@ -1,0 +1,10 @@
+# Единый перевод строк в репозитории — LF (одинаково в Windows-редакторе и в WSL)
+* text=auto eol=lf
+
+# Файлы, не нужные в архиве релиза (composer create-project / dist)
+/tests export-ignore
+/.github export-ignore
+/phpunit.xml export-ignore
+/phpcs.xml export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore

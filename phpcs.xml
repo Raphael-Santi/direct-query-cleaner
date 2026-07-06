@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<ruleset name="direct-query-cleaner">
+    <description>PSR-12 для src и tests</description>
+
+    <file>src</file>
+    <file>tests</file>
+    <file>bin</file>
+
+    <arg name="colors"/>
+    <arg value="p"/>
+
+    <rule ref="PSR12"/>
+</ruleset>
